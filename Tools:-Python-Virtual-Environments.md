@@ -12,4 +12,4 @@ Optional: If you wish to deploy it to Lambda:
 	1. `zip -r9 ${OLDPWD}/function.zip .`
 	1. `cd $OLDPWD`
 	1. `zip -g function.zip lambda_function.py`
-`aws lambda update-function-code --function-name a205159-cp-dev-cp-docrecs-personalize-interactions --zip-file fileb://function.zip`
+`aws lambda update-function-code --function-name aluno-scrapper-lambda --zip-file fileb://function.zip`
