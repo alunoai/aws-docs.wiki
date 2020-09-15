@@ -1,4 +1,3 @@
----
 ## License
 >You can check out the full license [here](https://www.aluno.ai)
 
