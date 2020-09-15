@@ -1,4 +1,4 @@
-# Working with Python Virtual Environments.
+# Working with Python Virtual Environments & Lambda Packages.
 
 Create Virtual Environment:
 
